@@ -1,0 +1,350 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<div class="dceo-premium-wrapper">
+  
+  <div class="dceo-announcement">
+    <div class="announcement-slider">
+      <span>Summer Sale: 60% OFF</span>
+    </div>
+  </div>
+
+  <header class="dceo-header">
+    <div class="header-top-row">
+      <div class="header-currency">
+        <span>Ukraine (UAH ₴)</span>
+        <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.2"/></svg>
+      </div>
+      
+      <a href="/" class="dceo-logo">D.CEO</a>
+      
+      <div class="header-icons">
+        <a href="/account/login" class="icon-link login-text">Login</a>
+        <a href="/search" class="icon-link">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="5"/><path d="M12 12L16 16"/></svg>
+        </a>
+        <a href="/cart" class="icon-link cart-icon-wrapper">
+          <svg width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5H17V19H1V5Z"/><path d="M5 5C5 2.23858 7.23858 0 10 0C12.7614 0 15 2.23858 15 5"/></svg>
+          <span class="cart-badge">0</span>
+        </a>
+      </div>
+    </div>
+
+    <nav class="dceo-nav">
+      <ul class="nav-list">
+        <li><a href="/collections/spring-summer-2026" class="nav-item active-season">SPRING/SUMMER 2026</a></li>
+        <li>
+          <a href="/collections/men" class="nav-item">SHOP MEN</a>
+        </li>
+        <li>
+          <a href="/collections/women" class="nav-item">SHOP WOMEN</a>
+        </li>
+        <li><a href="/pages/our-story" class="nav-item">OUR STORY</a></li>
+        <li>
+          <a href="/pages/support" class="nav-item">SUPPORT</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="dceo-hero">
+    <div class="hero-bg-image"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">MONACO ESCAPE</p>
+      <h1 class="hero-title">Riviera Chic</h1>
+      <p class="hero-flash-sale">Flash Sale: Get 60% OFF Sitewide</p>
+      <a href="/collections/all" class="hero-btn">SHOP NOW</a>
+    </div>
+  </section>
+
+</div>
+
+<style>
+  /* --- Переменные дизайна (Темно-синий и Белый) --- */
+  :root {
+    --dceo-dark-blue: #0A192F;
+    --dceo-white: #FFFFFF;
+    --dceo-gray-muted: #6E7E96;
+    --dceo-bg-light: #FBFBFD;
+    --dceo-transition: all 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  .dceo-premium-wrapper {
+    width: 100%;
+    background-color: var(--dceo-white);
+    font-family: 'Inter', sans-serif;
+    color: var(--dceo-dark-blue);
+    overflow: hidden;
+  }
+
+  /* --- Верхняя плашка --- */
+  .dceo-announcement {
+    background-color: var(--dceo-dark-blue);
+    color: var(--dceo-white);
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+
+  /* --- Шапка сайта --- */
+  .dceo-header {
+    background-color: var(--dceo-white);
+    padding: 25px 40px 15px 40px;
+    border-bottom: 1px solid rgba(10, 25, 47, 0.05);
+  }
+
+  .header-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+
+  .header-currency {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: var(--dceo-dark-blue);
+    cursor: pointer;
+    font-weight: 400;
+  }
+
+  /* Логотип в стиле тихой роскоши */
+  .dceo-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    letter-spacing: 7px;
+    color: var(--dceo-dark-blue);
+    text-decoration: none;
+    transition: var(--dceo-transition);
+    transform: translateY(0);
+    display: inline-block;
+  }
+  
+  .dceo-logo:hover {
+    opacity: 0.8;
+    letter-spacing: 9px;
+  }
+
+  .header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .icon-link {
+    color: var(--dceo-dark-blue);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: var(--dceo-transition);
+  }
+
+  .icon-link:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+  }
+
+  .login-text {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    font-weight: 400;
+  }
+
+  .cart-icon-wrapper {
+    position: relative;
+  }
+
+  .cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background-color: var(--dceo-dark-blue);
+    color: var(--dceo-white);
+    font-size: 0.65rem;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* --- Меню навигации --- */
+  .dceo-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .nav-list {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    align-items: center;
+  }
+
+  .nav-item {
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: var(--dceo-dark-blue);
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 6px;
+    transition: var(--dceo-transition);
+  }
+
+  .nav-item::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 1px;
+    background-color: var(--dceo-dark-blue);
+    transition: var(--dceo-transition);
+    transform: translateX(-50%);
+  }
+
+  .nav-item:hover::after {
+    width: 100%;
+  }
+
+  .active-season {
+    font-weight: 500;
+  }
+
+  /* --- Эффектный баннер (Монако) --- */
+  .dceo-hero {
+    position: relative;
+    max-width: 1650px;
+    height: 75vh;
+    margin: 30px auto;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* Задний фон: Кинематографичный вид на Монако с эффектом медленного наплыва (Ken Burns) */
+  .hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://images.unsplash.com/photo-1568849676085-51415703900f?q=80&w=1920&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center 35%;
+    animation: luxuryZoom 12s infinite alternate ease-in-out;
+    z-index: 1;
+  }
+
+  /* Дорогое затемнение для идеальной читаемости текста */
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(10, 25, 47, 0.15) 0%, rgba(10, 25, 47, 0.4) 100%);
+    z-index: 2;
+  }
+
+  /* Контент поверх баннера */
+  .hero-content {
+    position: relative;
+    z-index: 3;
+    color: var(--dceo-white);
+    max-width: 700px;
+    padding: 0 20px;
+    animation: fadeInUp 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  }
+
+  .hero-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-weight: 400;
+    opacity: 0.9;
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4.5rem;
+    font-weight: 300;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+  }
+
+  .hero-flash-sale {
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+    font-weight: 300;
+    opacity: 0.95;
+  }
+
+  /* Элегантная кнопка */
+  .hero-btn {
+    display: inline-block;
+    background-color: var(--dceo-white);
+    color: var(--dceo-dark-blue);
+    text-decoration: none;
+    padding: 15px 45px;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: var(--dceo-transition);
+    border: 1px solid var(--dceo-white);
+  }
+
+  .hero-btn:hover {
+    background-color: transparent;
+    color: var(--dceo-white);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+  }
+
+  /* --- Анимации --- */
+  @keyframes luxuryZoom {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.08); }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Адаптивность для мобильных устройств */
+  @media (max-width: 768px) {
+    .header-top-row { padding: 0 10px; }
+    .header-currency, .login-text { display: none; }
+    .dceo-logo { font-size: 1.8rem; }
+    .nav-list { gap: 15px; overflow-x: auto; width: 100%; padding-bottom: 5px; }
+    .nav-item { font-size: 0.7rem; white-space: nowrap; }
+    .dceo-hero { height: 60vh; margin: 15px 10px; }
+    .hero-title { font-size: 2.8rem; }
+    .hero-btn { padding: 12px 30px; }
+  }
+</style>
